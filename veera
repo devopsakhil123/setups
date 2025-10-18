@@ -1,0 +1,6 @@
+# this is updating the suggestions of the nginx installation
+sudo dnf install nginx -y
+# for the start of nginx, we use this
+  sudo systemctl start nginx
+  # to enable nginx in this code
+  sudo systemctl enable nginx
